@@ -1,0 +1,10 @@
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+*.xcuserdata/
+*.moved-aside
+IntuitionPad.xcodeproj/
+.swiftpm/
+.supabase/
+supabase/.temp/
